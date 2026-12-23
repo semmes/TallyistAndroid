@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Tallyist Privacy Policy
 
-**For Tallyist on Android. Last updated: September 11, 2026**
+**For Tallyist on Android. Last updated: December 22, 2026**
 
 Tallyist does not collect your data. Nothing you log reaches the developer.
 
@@ -79,7 +79,7 @@ shared.
 **The home screen widget.** If you place the widget, today's count is drawn by
 your launcher, which is a different app on your own device. It shows one number
 and a caption. No dates, no history, no totals, no per-drink detail. There is no
-widget unless you place one. It is excluded from the lock screen.
+widget unless you place one.
 
 ## What the rest of your phone can see
 
