@@ -30,14 +30,24 @@ instead, and your phone model and Android version.
 The **+** on the Today screen adds one drink per tap. By default that records
 one standard drink with nothing said about its type, size or strength, and those
 can be added afterwards or left out entirely. The caption under the counter
-always says what the next tap will add. **Add specific**, beside "Logged today",
+always says what the next tap will add. **Add drink type**, on the same screen,
 opens the type, size and strength controls for the times you want them. The home
 screen widget logs one drink without opening the app, the same way.
 
+**Can I log one without unlocking the phone?**
+Yes, with the **Log a drink** tile in Android's Quick Settings, which is added
+from the panel's own edit view. It logs one drink per tap. On Android 10 and
+later it shows today's count under its name while the phone is unlocked. Some
+phones also take widgets on the lock screen, and Tallyist has one for them that
+logs a drink and never shows the count. Neither can remove a drink.
+
 **How do I fix a mistake?**
 The **−** on Today removes the most recent drink, with an undo. Any entry can be
-edited or removed later from History or from a day in the calendar: tap the day,
-then tap the entry.
+edited or removed later, from Today, from History or from a day in the calendar.
+Tapping its row opens it. Swiping the row aside uncovers **Edit** on one side and
+**Remove** on the other, and a removal there has an undo too. The home screen
+widget also has a **−**. It takes back today's most recent drink, has no undo,
+and does nothing while the phone is locked.
 
 **How do I record a day where I didn't drink?**
 On Today, **Record no alcohol today**. For past days, tap the day in the
@@ -50,16 +60,25 @@ all the same answer at once: alcohol-free, or the same number of drinks on each.
 Days that already have a record are never touched.
 
 **What do the calendar colours mean?**
-One blue, light to dark, in four steps: 1 to 2, 3 to 5, 6 to 9, and 10 or more.
-Darker means more drinks. Alcohol-free days get an outline instead of a fill,
-and a plain cell means nothing was logged either way. The legend under the
-calendar names the steps.
+One blue in four steps: 1 to 2, 3 to 5, 6 to 9, and 10 or more. More drinks are
+darker in the light appearance, and lighter in the dark one. Alcohol-free days
+are grey with an outline, and a plain cell means nothing was logged either way.
+The legend under the calendar names the steps. **Month** and **Year** at the top
+switch between one month and the whole year.
+
+**Can I keep track of what I spend?**
+Yes, if you want to. **Track spending** in Settings is off until you turn it on.
+Amounts can then be added on Today, in History or on a day in the calendar, each
+marked **Out** or **Home** if you like. An amount belongs to a day and not to a
+drink, so a round for four or a case for the week fits as it is. Trends shows
+spending beside standard drinks. Each currency has its own total, and amounts are
+never converted. Turning the switch off hides the amounts and keeps them.
 
 **How do standard drinks work?**
-A standard drink is not the same size everywhere. Settings has three regions,
-United States at 14 g, United Kingdom at 8 g and Australia at 10 g, and every
-total re-expresses immediately when it changes. Changing region never changes
-what was logged, only how it is counted.
+A standard drink is not the same size everywhere. **Country** in Settings has
+three, United States at 14 g, United Kingdom at 8 g and Australia at 10 g, and
+every total re-expresses immediately when it changes. Changing the country never
+changes what was logged, only how it is counted.
 
 **Does my log sync between my devices?**
 No. Tallyist for Android has no sync and no sign-in. The log lives on the phone
@@ -68,20 +87,27 @@ switched on for the device, Android copies the log to a new phone during setup,
 and can restore it after a reinstall. That is Android's mechanism rather than
 the app's, and the developer is not part of it.
 
+**Can I get my log out of the app?**
+Yes. **Export log as CSV** in Settings makes a file a spreadsheet can open, with
+every drink and every alcohol-free day. If you have recorded spending, it goes
+along in a second file. The share sheet then asks where they should go.
+
 **What are the figures on Trends that mention other people?**
 They are published population statistics that ship inside the app, from named
 and dated surveys, with the source shown on the card. They are not data from
 other Tallyist users, and the comparison is worked out on your phone. Tallyist
 compares a figure to a published distribution of the same figure. It sets no
-target and names no limit.
+target and names no limit. Each comparison has its own switch in Settings, under
+**Comparisons**.
 
 **How do I delete my data?**
 Three steps, and only the first is inside the app.
 
-1. Entries can be deleted one at a time, from Today, from History, or from a day
-   in the calendar. A recorded alcohol-free day can be cleared the same way. A
-   deletion of this kind hides the entry everywhere in the app, but the record of
-   it stays in storage so that a restored backup does not bring the drink back.
+1. Any drink and any amount can be deleted, one at a time, from Today, from
+   History, or from a day in the calendar. A recorded alcohol-free day can be
+   cleared from Today or from the calendar. A deletion of this kind hides the
+   entry everywhere in the app, but the record of it stays in storage so that a
+   restored backup does not bring it back.
 2. Uninstalling removes everything on the device. The same result without
    uninstalling is in Android's Settings app, under Apps, then Tallyist, then
    Storage and cache, then Clear storage.
